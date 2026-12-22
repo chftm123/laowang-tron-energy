@@ -11,7 +11,7 @@ Rent 65,000 energy instead and pay **from 0.5 TRX** per transfer — price moves
 ## What you get
 - **Single transfer** — top up your balance once, energy is delivered to any address in seconds.
 - **Auto-renew** — energy is refilled automatically after each transfer, from 1.4 TRX.
-- Works with any wallet (TronLink, Trust Wallet, TokenPocket, exchanges' withdrawal addresses…).
+- Works with any wallet you hold the keys to (TronLink, Trust Wallet, TokenPocket…). Not for exchange accounts — an exchange sends from its own addresses, so rented energy does nothing there.
 
 ## How it works
 1. Open the bot, top up TRX or USDT.
